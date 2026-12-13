@@ -90,7 +90,7 @@ import numpy as np
 array = np.array([[1, 2, 3],
                   [4, 5, 6],
                   [7, 8, 9]])
-new_column = np.array([[20], [50], [80]])
+new_column = np.array([20, 50, 80])
 without_second_column = np.delete(array, 1, axis=1)
 updated_array = np.insert(without_second_column, 1, new_column, axis=1)
 
